@@ -10,28 +10,8 @@
       "request": {
         "method": "GET",
         "header": [],
-        "description": "",
-        "url": {
-          "raw": "http://other.cubix.localhost:8080/call/b?name=InsertYourNameHere",
-          "host": [
-            "other",
-            "cubix",
-            "localhost"
-          ],
-          "path": [],
-          "query": [
-            {
-              "key": "name",
-              "value": "InsertYourNameHere"
-            }
-          ],
-          "variable": []
-        }
+        "url": "http://other.cubix.localhost:8080/call/b?name=InsertYourNameHere"
       }
-    },
-    {
-      "name": "bruno",
-      "event": []
     }
   ],
   "variable": []
